@@ -1,0 +1,70 @@
+name: Publish PSstudio 3.0.1 release
+
+on:
+  push:
+    paths:
+      - ".github/workflows/publish-release.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download installer from Drive and verify it
+        run: |
+          curl -L --fail --retry 3 -o PSstudio-Setup-3.0.1.exe \
+            "https://drive.usercontent.google.com/download?id=17m5jAizbrOCuWx-CZaeRL98wdI7xX8xE&export=download&confirm=t"
+          test "$(stat -c%s PSstudio-Setup-3.0.1.exe)" = "143356723"
+          python3 - <<'PY'
+          import base64, hashlib, sys
+          h = hashlib.sha512()
+          with open("PSstudio-Setup-3.0.1.exe", "rb") as f:
+              for chunk in iter(lambda: f.read(1 << 20), b""):
+                  h.update(chunk)
+          expected = "2RThn+xD7MAkcNrHa8e6YhNDHFk2cS2K/V02RIvhG3dyGivscmz0AiKkPtKc64rQNpWRo7zttgYjPEHi3gXg9Q=="
+          actual = base64.b64encode(h.digest()).decode()
+          if actual != expected:
+              sys.exit(f"sha512 mismatch: {actual}")
+          print("installer verified")
+          PY
+
+      - name: Write latest.yml and release notes
+        run: |
+          cat > latest.yml <<'YAML'
+          version: 3.0.1
+          files:
+            - url: PSstudio-Setup-3.0.1.exe
+              sha512: 2RThn+xD7MAkcNrHa8e6YhNDHFk2cS2K/V02RIvhG3dyGivscmz0AiKkPtKc64rQNpWRo7zttgYjPEHi3gXg9Q==
+              size: 143356723
+          path: PSstudio-Setup-3.0.1.exe
+          sha512: 2RThn+xD7MAkcNrHa8e6YhNDHFk2cS2K/V02RIvhG3dyGivscmz0AiKkPtKc64rQNpWRo7zttgYjPEHi3gXg9Q==
+          releaseDate: '2026-12-21T18:01:32.000Z'
+          YAML
+          cat > notes.txt <<'TXT'
+          PSstudio 3.0.1
+
+          Rilis pertama PSstudio untuk Windows, sekaligus saluran pembaruan otomatis. Aplikasi yang terpasang dari installer ini akan menawarkan versi baru sendiri saat dibuka (perlu internet), dan foto serta pengaturan tidak hilang saat memperbarui.
+
+          Trial 7 hari fitur penuh tanpa watermark. Sesudah trial, mode gratis tetap bisa dipakai dengan watermark per foto dan fitur AI terkunci. Berlangganan mulai Rp10.000 bulan pertama lewat WhatsApp 0851-5602-8912.
+
+          Catatan instalasi: Windows mungkin menampilkan peringatan SmartScreen karena aplikasi belum memakai sertifikat code-signing. Klik More info, lalu Run anyway.
+          TXT
+
+      - name: Publish release v3.0.1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v3.0.1 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release v3.0.1 already exists, uploading assets with --clobber"
+            gh release upload v3.0.1 PSstudio-Setup-3.0.1.exe latest.yml \
+              --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create v3.0.1 PSstudio-Setup-3.0.1.exe latest.yml \
+              --repo "$GITHUB_REPOSITORY" \
+              --title "PSstudio 3.0.1" \
+              --notes-file notes.txt \
+              --latest
+          fi
