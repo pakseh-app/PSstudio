@@ -1,0 +1,11 @@
+PSstudio 3.0.2
+
+Perubahan:
+- Harga paket 1 Bulan 1 perangkat menjadi Rp15.000/bulan.
+- Pengguna yang sudah berlangganan PRO tidak lagi melihat popup informasi di awal.
+
+Aplikasi yang terpasang dari installer 3.0.1 akan menawarkan pembaruan ini sendiri saat dibuka (perlu internet). Foto, pengaturan, trial, dan lisensi tidak hilang saat memperbarui.
+
+Trial 7 hari fitur penuh tanpa watermark. Sesudah trial, mode gratis tetap bisa dipakai dengan watermark per foto dan fitur AI terkunci. Berlangganan mulai Rp15.000/bulan lewat WhatsApp 0851-5602-8912.
+
+Catatan instalasi: Windows mungkin menampilkan peringatan SmartScreen karena aplikasi belum memakai sertifikat code-signing. Klik More info, lalu Run anyway.
