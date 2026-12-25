@@ -5,7 +5,7 @@ Perubahan:
 - Warna teks, warna dasar/motif/aksen template bisa diubah; jarak logo, ukuran teks, dan jeda pengulangan teks bisa diatur.
 - Logo yang dimasukkan langsung membuka editor crop (Lingkaran/Kotak, geser, zoom, putar 90 dan sudut bebas) dan hasil crop otomatis masuk menggantikan lingkaran inisial di tiap segmen; bisa crop ulang dan tersimpan otomatis.
 - Tombol Cetak, Simpan PNG, dan Simpan PDF di Cetak Lanyard berfungsi; pengguna belum PRO melihat dialog berlangganan yang jelas.
-- Watermark lanyard mengikuti aturan yang sama seperti foto di pratinjau dan hasil ekspor/cetak.
+- Watermark utama menjadi 20% (outline 10%) di semua mode: Polaroid, Pas Foto, Kalender, Kartu Nama, Label Nama Undangan, dan Cetak Lanyard, di pratinjau dan hasil ekspor/cetak. Web belum PRO dan desktop gratis berwatermark; web PRO dan desktop trial/PRO bersih.
 
 Aplikasi yang terpasang dari installer sebelumnya akan menawarkan pembaruan ini sendiri saat dibuka (perlu internet). Foto, pengaturan, trial, dan lisensi tidak hilang saat memperbarui.
 
