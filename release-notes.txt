@@ -1,10 +1,13 @@
-PSstudio 3.0.2
+PSstudio 3.0.3
 
 Perubahan:
-- Harga paket 1 Bulan 1 perangkat menjadi Rp15.000/bulan.
-- Pengguna yang sudah berlangganan PRO tidak lagi melihat popup informasi di awal.
+- Baru: Cetak Lanyard (PRO, label DEMO — masih tahap pengembangan) dengan 96 template termasuk tema Simpel Elegan, banyak pilihan font termasuk Supreme Style, upload desain pribadi, dan editor desain manual langsung di tali.
+- Warna teks, warna dasar/motif/aksen template bisa diubah; jarak logo, ukuran teks, dan jeda pengulangan teks bisa diatur.
+- Logo yang dimasukkan langsung membuka editor crop (Lingkaran/Kotak, geser, zoom, putar 90 dan sudut bebas) dan hasil crop otomatis masuk menggantikan lingkaran inisial di tiap segmen; bisa crop ulang dan tersimpan otomatis.
+- Tombol Cetak, Simpan PNG, dan Simpan PDF di Cetak Lanyard berfungsi; pengguna belum PRO melihat dialog berlangganan yang jelas.
+- Watermark lanyard mengikuti aturan yang sama seperti foto di pratinjau dan hasil ekspor/cetak.
 
-Aplikasi yang terpasang dari installer 3.0.1 akan menawarkan pembaruan ini sendiri saat dibuka (perlu internet). Foto, pengaturan, trial, dan lisensi tidak hilang saat memperbarui.
+Aplikasi yang terpasang dari installer sebelumnya akan menawarkan pembaruan ini sendiri saat dibuka (perlu internet). Foto, pengaturan, trial, dan lisensi tidak hilang saat memperbarui.
 
 Trial 7 hari fitur penuh tanpa watermark. Sesudah trial, mode gratis tetap bisa dipakai dengan watermark per foto dan fitur AI terkunci. Berlangganan mulai Rp15.000/bulan lewat WhatsApp 0851-5602-8912.
 
