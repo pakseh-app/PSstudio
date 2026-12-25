@@ -1,7 +1,7 @@
-PSstudio 3.0.5
+PSstudio 3.0.6
 
 Perubahan:
-- Perbaikan: thumbnail halaman bersambung Cetak Lanyard sekarang bisa diklik/diketuk untuk melihat pratinjau tiap halaman, bolak-balik antar halaman. Keterangan halaman dan bingkai thumbnail terpilih ikut berubah.
+- Perbaikan: pratinjau Cetak Lanyard sekarang tajam saat diperbesar. Teks, logo, dan motif tali tetap jelas di tampilan Ikuti Tali maupun canvas kertas A4/F4/A3/Custom.
 
 Aplikasi yang terpasang dari installer sebelumnya akan menawarkan pembaruan ini sendiri saat dibuka (perlu internet). Foto, pengaturan, trial, dan lisensi tidak hilang saat memperbarui.
 
