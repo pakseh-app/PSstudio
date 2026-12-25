@@ -1,11 +1,8 @@
-PSstudio 3.0.3
+PSstudio 3.0.4
 
 Perubahan:
-- Baru: Cetak Lanyard (PRO, label DEMO — masih tahap pengembangan) dengan 96 template termasuk tema Simpel Elegan, banyak pilihan font termasuk Supreme Style, upload desain pribadi, dan editor desain manual langsung di tali.
-- Warna teks, warna dasar/motif/aksen template bisa diubah; jarak logo, ukuran teks, dan jeda pengulangan teks bisa diatur.
-- Logo yang dimasukkan langsung membuka editor crop (Lingkaran/Kotak, geser, zoom, putar 90 dan sudut bebas) dan hasil crop otomatis masuk menggantikan lingkaran inisial di tiap segmen; bisa crop ulang dan tersimpan otomatis.
-- Tombol Cetak, Simpan PNG, dan Simpan PDF di Cetak Lanyard berfungsi; pengguna belum PRO melihat dialog berlangganan yang jelas.
-- Watermark utama menjadi 20% (outline 10%) di semua mode: Polaroid, Pas Foto, Kalender, Kartu Nama, Label Nama Undangan, dan Cetak Lanyard, di pratinjau dan hasil ekspor/cetak. Web belum PRO dan desktop gratis berwatermark; web PRO dan desktop trial/PRO bersih.
+- Baru: ukuran custom Cetak Lanyard — lebar tali custom 10–40 mm dan panjang tali custom 50–150 cm, langsung terlihat di pratinjau dan sama di hasil cetak/PNG/PDF.
+- Baru: canvas kertas cetak Cetak Lanyard bisa diatur — Ikuti Tali, A4, A3, A3+, F4, atau Custom lebar × panjang kertas mm. Pratinjau menunjukkan tali depan-belakang di atas kertas pilihan. Tali tidak pernah dikecilkan; bila tali lebih panjang dari kertas, hasil menjadi halaman bersambung dengan garis dan nomor sambungan, ukuran mm tetap persis. Cetak pada skala 100%.
 
 Aplikasi yang terpasang dari installer sebelumnya akan menawarkan pembaruan ini sendiri saat dibuka (perlu internet). Foto, pengaturan, trial, dan lisensi tidak hilang saat memperbarui.
 

@@ -1,7 +1,7 @@
 {
-  "version": "3.0.3",
-  "installer": "PSstudio-Setup-3.0.3.exe",
-  "size": 143499975,
-  "sha512": "8kyA3CI6uGI84pfKe99HBO7ZUYu3CU001pRP81sC3uzLwDWk/e7TqvS3O256Mq3XYxu7bVS9K9+oDHdgxm5n+Q==",
-  "releaseDate": "2026-12-25T04:44:36.000Z"
+  "version": "3.0.4",
+  "installer": "PSstudio-Setup-3.0.4.exe",
+  "size": 143505309,
+  "sha512": "aBx7BpfZeCBhxB/KqgQ2lhUsvX3cuYWtoqJ1EsUidnfW/0NPaULvf/SOnLHWDl3lzkbsRRGe2oOQ8PkdRm1dXQ==",
+  "releaseDate": "2026-12-25T05:36:50.000Z"
 }
