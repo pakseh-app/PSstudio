@@ -1,10 +1,4 @@
-PSstudio 3.0.6
+PSstudio 3.0.9
 
-Perubahan:
-- Perbaikan: pratinjau Cetak Lanyard sekarang tajam saat diperbesar. Teks, logo, dan motif tali tetap jelas di tampilan Ikuti Tali maupun canvas kertas A4/F4/A3/Custom.
-
-Aplikasi yang terpasang dari installer sebelumnya akan menawarkan pembaruan ini sendiri saat dibuka (perlu internet). Foto, pengaturan, trial, dan lisensi tidak hilang saat memperbarui.
-
-Trial 7 hari fitur penuh tanpa watermark. Sesudah trial, mode gratis tetap bisa dipakai dengan watermark per foto dan fitur AI terkunci. Berlangganan mulai Rp15.000/bulan lewat WhatsApp 0851-5602-8912.
-
-Catatan instalasi: Windows mungkin menampilkan peringatan SmartScreen karena aplikasi belum memakai sertifikat code-signing. Klik More info, lalu Run anyway.
+- Perbaikan Cetak Lanyard: ujung tali sekarang presisi. Motif bertemu rapi di ujung dekat klip, teks dan logo pertama/terakhir utuh dengan jarak ke ujung yang pas.
+- Asset template Premium tetap ringan dan tajam untuk cetak.
