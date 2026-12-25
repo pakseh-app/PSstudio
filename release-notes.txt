@@ -1,8 +1,7 @@
-PSstudio 3.0.4
+PSstudio 3.0.5
 
 Perubahan:
-- Baru: ukuran custom Cetak Lanyard — lebar tali custom 10–40 mm dan panjang tali custom 50–150 cm, langsung terlihat di pratinjau dan sama di hasil cetak/PNG/PDF.
-- Baru: canvas kertas cetak Cetak Lanyard bisa diatur — Ikuti Tali, A4, A3, A3+, F4, atau Custom lebar × panjang kertas mm. Pratinjau menunjukkan tali depan-belakang di atas kertas pilihan. Tali tidak pernah dikecilkan; bila tali lebih panjang dari kertas, hasil menjadi halaman bersambung dengan garis dan nomor sambungan, ukuran mm tetap persis. Cetak pada skala 100%.
+- Perbaikan: thumbnail halaman bersambung Cetak Lanyard sekarang bisa diklik/diketuk untuk melihat pratinjau tiap halaman, bolak-balik antar halaman. Keterangan halaman dan bingkai thumbnail terpilih ikut berubah.
 
 Aplikasi yang terpasang dari installer sebelumnya akan menawarkan pembaruan ini sendiri saat dibuka (perlu internet). Foto, pengaturan, trial, dan lisensi tidak hilang saat memperbarui.
 
