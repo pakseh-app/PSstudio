@@ -1,4 +1,6 @@
-PSstudio 3.0.11
+PSstudio 3.0.12
 
-- Perbaikan Surat Lamaran: tanpa foto, font sama tanpa bold.
-- Template Umum menjadi isi bawaan surat lamaran.
+- Pilihan font untuk CV dan Surat Lamaran.
+- Kolom tanggal dan perusahaan pada surat lamaran.
+- Watermark diagonal CV/surat lebih tipis.
+- Perbaikan surat lamaran tanpa foto, font sama tanpa bold, Template Umum bawaan.
