@@ -1,6 +1,4 @@
-PSstudio 3.0.10
+PSstudio 3.0.11
 
-- Fitur baru: Buat CV & Surat Lamaran. Tersedia 41 template CV dan 14 template tampilan surat lamaran.
-- 9 pilihan isi surat siap pakai, termasuk Template Umum, dan profil terisi otomatis dari data yang dimasukkan.
-- Layout bisa diseret dan diatur posisinya, ukuran kertas A4/F4.
-- Untuk pengguna non-PRO, hasil CV dan surat diberi watermark diagonal abu-abu; pengguna PRO bersih tanpa watermark.
+- Perbaikan Surat Lamaran: tanpa foto, font sama tanpa bold.
+- Template Umum menjadi isi bawaan surat lamaran.
