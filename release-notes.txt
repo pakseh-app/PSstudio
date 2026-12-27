@@ -1,8 +1,4 @@
-PSstudio 3.0.17
+PSstudio 3.0.18
 
-- Audit menyeluruh semua menu: setiap tombol dan alat di Polaroid, Pas Foto, Kalender, Kartu Nama, Label Undangan, Lanyard, CV & Surat Lamaran, dan Dokumen & PDF dijalankan dan diperbaiki yang tidak berjalan.
-- Kalender tidak lagi membeku saat ganti ukuran kertas, dan ukuran kertas 10R/12R kini benar.
-- Simpan PDF bisa offline, putar isi foto transparan tidak jadi hitam, pdf.js desktop terbundel offline.
-- Watermark kini ikut di semua hasil unduh non-PRO, termasuk unduh PNG halaman Dokumen & PDF; PRO dan trial tetap bersih.
-- Gambar sisipan di editor Tulis bisa digeser bebas ke mana saja, diubah ukuran dengan menarik sudutnya, crop dengan dobel klik, dan dirotasi.
-- Kunci PRO dan lisensi diperketat agar ekspor tidak terbuka sendiri.
+- Perbaikan tampilan editor Dokumen & PDF yang tiba-tiba meledak zoom: kertas terkunci aman di layar, dokumen lama yang sudah kacau pulih saat dibuka, ada tombol Reset Tampilan.
+- Crop gambar sisipan kini bebas: bingkai crop ditarik dari 8 sudut/sisi, lebar dan tinggi diatur sendiri-sendiri tanpa terkunci rasio, hasil sesuai bingkai di ekspor dan cetak.
