@@ -5,3 +5,5 @@ PSstudio 3.0.16
 - Edit PDF: import PDF, tambah teks, kotak penutup putih untuk menutup teks lama lalu tulis penggantinya, gambar/tanda tangan, coretan bebas, simpan PDF baru.
 - PDF ke Gambar: tiap halaman PDF jadi PNG/JPG, pilih skala/kualitas, unduh per halaman atau semua dalam ZIP.
 - Gabung PDF: beberapa gambar/PDF jadi satu PDF, atur urutan, putar, hapus halaman, ukuran kertas A4/F4/ikuti ukuran file.
+- Perbaikan toolbar editor Tulis: memilih teks lalu mengubah font, ukuran, warna, tebal/miring/garis bawah, dan rata teks kini bekerja, termasuk mengubah warna judul.
+- Menu Dokumen & PDF, Cetak Lanyard, dan Kalender Foto kini berlabel BETA karena masih dalam pengembangan.
