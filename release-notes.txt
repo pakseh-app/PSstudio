@@ -1,6 +1,3 @@
-PSstudio 3.0.12
+PSstudio 3.0.13
 
-- Pilihan font untuk CV dan Surat Lamaran.
-- Kolom tanggal dan perusahaan pada surat lamaran.
-- Watermark diagonal CV/surat lebih tipis.
-- Perbaikan surat lamaran tanpa foto, font sama tanpa bold, Template Umum bawaan.
+- Perbaikan kolom Posisi yang Dilamar pada Surat Lamaran: perubahan posisi langsung masuk ke isi surat dan tersimpan.
