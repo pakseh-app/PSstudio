@@ -1,4 +1,7 @@
-PSstudio 3.0.15
+PSstudio 3.0.16
 
-- Centang Tampil/Sembunyi pada CV dan Surat Lamaran kini sinkron dengan pratinjau, ikon segitiga panel berputar saat dibuka/ditutup.
-- Edit per teks dari pratinjau diperbaiki untuk PC dan HP.
+- Menu PRO baru Dokumen & PDF, satu jendela dengan empat tab.
+- Tulis: editor dokumen seperti Word dari halaman kosong A4/F4, pilihan font dan ukuran, tebal/miring/garis bawah, warna, rata kiri/tengah/kanan/penuh, daftar titik/nomor, sisip gambar, simpan PDF/PNG dan cetak.
+- Edit PDF: import PDF, tambah teks, kotak penutup putih untuk menutup teks lama lalu tulis penggantinya, gambar/tanda tangan, coretan bebas, simpan PDF baru.
+- PDF ke Gambar: tiap halaman PDF jadi PNG/JPG, pilih skala/kualitas, unduh per halaman atau semua dalam ZIP.
+- Gabung PDF: beberapa gambar/PDF jadi satu PDF, atur urutan, putar, hapus halaman, ukuran kertas A4/F4/ikuti ukuran file.
