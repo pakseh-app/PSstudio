@@ -1,3 +1,4 @@
-PSstudio 3.0.13
+PSstudio 3.0.14
 
-- Perbaikan kolom Posisi yang Dilamar pada Surat Lamaran: perubahan posisi langsung masuk ke isi surat dan tersimpan.
+- Nama perusahaan (PT) pada Surat Lamaran tampil utuh sebaris.
+- Edit per teks langsung dari pratinjau CV dan Surat Lamaran: ketuk teksnya, ubah kata/huruf, tambah baris baru (Enter).
