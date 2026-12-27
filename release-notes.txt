@@ -1,4 +1,4 @@
-PSstudio 3.0.14
+PSstudio 3.0.15
 
-- Nama perusahaan (PT) pada Surat Lamaran tampil utuh sebaris.
-- Edit per teks langsung dari pratinjau CV dan Surat Lamaran: ketuk teksnya, ubah kata/huruf, tambah baris baru (Enter).
+- Centang Tampil/Sembunyi pada CV dan Surat Lamaran kini sinkron dengan pratinjau, ikon segitiga panel berputar saat dibuka/ditutup.
+- Edit per teks dari pratinjau diperbaiki untuk PC dan HP.
