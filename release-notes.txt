@@ -1,9 +1,8 @@
-PSstudio 3.0.16
+PSstudio 3.0.17
 
-- Menu PRO baru Dokumen & PDF, satu jendela dengan empat tab.
-- Tulis: editor dokumen seperti Word dari halaman kosong A4/F4, pilihan font dan ukuran, tebal/miring/garis bawah, warna, rata kiri/tengah/kanan/penuh, daftar titik/nomor, sisip gambar, simpan PDF/PNG dan cetak.
-- Edit PDF: import PDF, tambah teks, kotak penutup putih untuk menutup teks lama lalu tulis penggantinya, gambar/tanda tangan, coretan bebas, simpan PDF baru.
-- PDF ke Gambar: tiap halaman PDF jadi PNG/JPG, pilih skala/kualitas, unduh per halaman atau semua dalam ZIP.
-- Gabung PDF: beberapa gambar/PDF jadi satu PDF, atur urutan, putar, hapus halaman, ukuran kertas A4/F4/ikuti ukuran file.
-- Perbaikan toolbar editor Tulis: memilih teks lalu mengubah font, ukuran, warna, tebal/miring/garis bawah, dan rata teks kini bekerja, termasuk mengubah warna judul.
-- Menu Dokumen & PDF, Cetak Lanyard, dan Kalender Foto kini berlabel BETA karena masih dalam pengembangan.
+- Audit menyeluruh semua menu: setiap tombol dan alat di Polaroid, Pas Foto, Kalender, Kartu Nama, Label Undangan, Lanyard, CV & Surat Lamaran, dan Dokumen & PDF dijalankan dan diperbaiki yang tidak berjalan.
+- Kalender tidak lagi membeku saat ganti ukuran kertas, dan ukuran kertas 10R/12R kini benar.
+- Simpan PDF bisa offline, putar isi foto transparan tidak jadi hitam, pdf.js desktop terbundel offline.
+- Watermark kini ikut di semua hasil unduh non-PRO, termasuk unduh PNG halaman Dokumen & PDF; PRO dan trial tetap bersih.
+- Gambar sisipan di editor Tulis bisa digeser bebas ke mana saja, diubah ukuran dengan menarik sudutnya, crop dengan dobel klik, dan dirotasi.
+- Kunci PRO dan lisensi diperketat agar ekspor tidak terbuka sendiri.
