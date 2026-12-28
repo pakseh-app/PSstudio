@@ -1,4 +1,5 @@
-PSstudio 3.0.18
+PSstudio 3.0.19
 
-- Perbaikan tampilan editor Dokumen & PDF yang tiba-tiba meledak zoom: kertas terkunci aman di layar, dokumen lama yang sudah kacau pulih saat dibuka, ada tombol Reset Tampilan.
-- Crop gambar sisipan kini bebas: bingkai crop ditarik dari 8 sudut/sisi, lebar dan tinggi diatur sendiri-sendiri tanpa terkunci rasio, hasil sesuai bingkai di ekspor dan cetak.
+- Kartu Nama: upload desain sendiri PNG/JPG/PDF (halaman pertama PDF), bisa di-crop geser/zoom, teks bebas tetap bisa ditambah di atas desain.
+- Posisi blok kartu nama bisa rata tengah lembar untuk mesin percetakan; margin atas/kiri dan jarak antar kartu bisa diatur angkanya, kanan/bawah menyesuaikan.
+- Foto di kartu nama bisa digeser bebas ke mana saja.
