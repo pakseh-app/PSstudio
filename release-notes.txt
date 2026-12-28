@@ -1,5 +1,4 @@
-PSstudio 3.0.19
+PSstudio 3.0.20
 
-- Kartu Nama: upload desain sendiri PNG/JPG/PDF (halaman pertama PDF), bisa di-crop geser/zoom, teks bebas tetap bisa ditambah di atas desain.
-- Posisi blok kartu nama bisa rata tengah lembar untuk mesin percetakan; margin atas/kiri dan jarak antar kartu bisa diatur angkanya, kanan/bawah menyesuaikan.
-- Foto di kartu nama bisa digeser bebas ke mana saja.
+- Kartu Nama: tombol Upload Desain Pribadi (template sendiri) kini di atas, tepat di bawah Foto Khusus Kartu Nama dan sebelum Nama/Tema, jadi langsung terlihat tanpa scroll jauh di HP.
+- Panel posisi blok kartu (rata tengah, margin atas/kiri, jarak antar kartu) kini ikut tampil di jendela Kartu Nama.
