@@ -1,4 +1,3 @@
-PSstudio 3.0.20
+PSstudio 3.0.21
 
-- Kartu Nama: tombol Upload Desain Pribadi (template sendiri) kini di atas, tepat di bawah Foto Khusus Kartu Nama dan sebelum Nama/Tema, jadi langsung terlihat tanpa scroll jauh di HP.
-- Panel posisi blok kartu (rata tengah, margin atas/kiri, jarak antar kartu) kini ikut tampil di jendela Kartu Nama.
+- Buat CV & Surat Lamaran: panel Foto CV di HP kini tampil di atas pratinjau dan bisa diklik untuk upload/atur foto, tidak lagi tertutup pratinjau.
