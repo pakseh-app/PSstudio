@@ -1,6 +1,5 @@
-PSstudio 3.0.22
+PSstudio 3.0.23
 
-- Kalender Maker super: foto custom 1 kotak besar + 6 kotak kecil, kotak bisa digeser bebas dan diatur ukurannya, foto kecil lingkaran bisa diarahkan bebas satu per satu.
-- 72 template kalender modern dalam 6 kategori, diunduh dulu saat dipilih lalu tersimpan di cache; desktop terbundel offline.
-- Warna gradasi bisa diatur manual, arah dan bentuknya (lurus, lingkaran, melengkung, cermin) bisa dipilih.
-- Layout Foto Full seperti kalender sekolah: foto utama full, foto lingkaran melayang, banner instansi, judul Kalender Tahun besar, kotak visi, kartu bulan membulat. Variasi Sekolah, Kantor, dan Umum.
+- Undang Teman: tiap pengguna dapat kode dan link undangan sendiri di menu Undang Teman, bisa dibagikan lewat WhatsApp. Belum PRO juga boleh mengundang, bonus tersimpan dan aktif saat berlangganan.
+- Bonus pengundang tergantung paket teman yang berlangganan: +7 hari (1 Bulan), +14 hari (3 Bulan), +30 hari (6 Bulan), +60 hari (1 Tahun). Teman yang diundang dapat tambahan +3 hari.
+- Bonus masuk otomatis setelah teman berlangganan, lengkap dengan pemberitahuan dan riwayat di aplikasi.
