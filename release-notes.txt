@@ -1,3 +1,5 @@
-PSstudio 3.0.24
+PSstudio 3.0.25
 
-- Perbaikan: pilihan 72 template kalender yang tertutup/tidak tampil di HP sekarang tampil dan bisa diklik.
+- Dokumen & PDF: Undo/Redo, klik teks memilih/menggeser (tidak menambah teks baru), dobel klik edit di tempat, teks bisa dipindah bebas, ditarik sudutnya untuk mengubah ukuran, dan diputar.
+- Kalender: ekspor 12 lembar tidak membeku, Foto Full lebih rapi, angka tanggal berkotak dan jelas, tanggal Jawa + pasaran, menu dobel klik, kotak visi adaptif + 16 tema + bisa diseret, Bulan Mulai bisa menyeberang tahun.
+- Undang Teman tetap bisa dibuka saat offline.
