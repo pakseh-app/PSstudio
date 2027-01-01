@@ -1,3 +1,5 @@
-PSstudio 3.0.26
+PSstudio 3.0.27
 
-- Kalender: ukuran angka tanggal bisa diatur 60-160% lewat slider Ukuran Angka Kalender, tersimpan dan berlaku di pratinjau, ekspor, dan cetak.
+- Kalender: pratinjau jauh lebih tajam di HP.
+- Kalender: teks Jawa di kotak angka kini hanya tanggal dan pasaran (mis. 22 Pon).
+- Kalender: kontrol foto kecil (jumlah, bentuk, ukuran, posisi, susunan) benar-benar berfungsi.
